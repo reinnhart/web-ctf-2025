@@ -1,0 +1,92 @@
+[
+  {
+    "id": "web1",
+    "category": "Web Exploitation",
+    "name": "Question 1: Pemula",
+    "points": 100,
+    "difficulty": "Easy",
+    "description": "Fokus ke soal, dan cari tata caranya, semangat!!.",
+    "url": "/attachments/web1/index.html",
+    "answer": "dummy_hash_web1_replace_with_actual"
+  },
+  {
+    "id": "web2",
+    "category": "Web Exploitation",
+    "name": "Question 2: Dashboard - Mencari Flag dengan JavaScript Injection",
+    "points": 150,
+    "difficulty": "Medium",
+    "description": "Kamu mengakses sebuah dashboard untuk peserta. Halaman ini memiliki beberapa tombol dan area untuk memasukkan input. Flag disembunyikan dalam elemen yang hanya bisa diakses melalui JavaScript injection.",
+    "url": "/attachments/web2/index.html",
+    "answer": "dummy_hash_web2_replace_with_actual"
+  },
+  {
+    "id": "web3",
+    "category": "Web Exploitation",
+    "name": "Question 3: Address Bar Browser",
+    "points": 200,
+    "difficulty": "Medium",
+    "description": "Di halaman ini, kalian akan menemui sebuah file yang tampaknya biasa saja, tetapi ada sesuatu yang tersembunyi di dalamnya. Tugas kalian adalah menemukan flag yang tersembunyi dalam sistem ini dengan cara mengganti nama file di address bar browser kalian. Halaman ini memberikan petunjuk tentang bagaimana cara mengakses file lain yang tersembunyi di sistem ini. Tidak ada yang langsung terlihat, jadi kalian perlu berpikir tentang struktur URL dan bagaimana nama file dapat mempengaruhi hasil yang kalian dapatkan.",
+    "url": "/attachments/web3/index.html",
+    "answer": "dummy_hash_web3_replace_with_actual"
+  },
+  {
+    "id": "crypto1",
+    "category": "Cryptography",
+    "name": "Question 1: Caesar Cipher (Shift 3)",
+    "points": 100,
+    "difficulty": "Easy",
+    "description": "Pada soal ini, kalian akan mengenal metode enkripsi sederhana yang disebut Caesar Cipher. Di metode ini, setiap huruf dalam teks digeser beberapa posisi dalam alfabet.\n\nTugas kalian adalah decode teks yang terenkripsi menggunakan Caesar Cipher dengan shift 3.\n\nTeks yang di decode adalah: VLMD{o4qmxw_w3uxv}\n\nReferensi Decoder: https://cryptii.com/pipes/caesar-cipher",
+    "attachment": null,
+    "answer": "dummy_hash_crypto1_replace_with_actual"
+  },
+  {
+    "id": "crypto2",
+    "category": "Cryptography",
+    "name": "Question 2: Alphabetical Substitution",
+    "points": 150,
+    "difficulty": "Medium",
+    "description": "Pada soal ini, kalian akan menggunakan teknik Substitution Cipher di mana setiap huruf dalam pesan asli digantikan oleh huruf lain berdasarkan aturan tertentu, untuk lebih mudah nya kamu bisa menggunakan decoder seperti soal sebelumnya. Cari sendiri ya, teliti kuncinya di soal soal. Kamu bisa google aja nama decoder nya.\n\nYang harus kamu decode adalah: HRQZ{4h1p_zh1p}",
+    "attachment": null,
+    "answer": "dummy_hash_crypto2_replace_with_actual"
+  },
+  {
+    "id": "crypto3",
+    "category": "Cryptography",
+    "name": "Question 3: Morse Code",
+    "points": 150,
+    "difficulty": "Medium",
+    "description": ".--- .- -.. .. / .- -. .- -.- / .--. .-. .- -- ..- -.- .- / .... . .... .",
+    "attachment": null,
+    "answer": "dummy_hash_crypto3_replace_with_actual"
+  },
+  {
+    "id": "crypto4",
+    "category": "Cryptography",
+    "name": "Question 4: Hex Decoder",
+    "points": 200,
+    "difficulty": "Medium",
+    "description": "Pada soal ini, kalian akan belajar mengenai encoding menggunakan Hexadecimal (heksadesimal), yaitu sistem bilangan berbasis 16. Seperti soal nomer 2, kalian harus mencari sendiri encoder-nya.\n\nYang harus kalian decode adalah:\n53494A417B77346A61725F6D346E757331345F74336D7034746E79615F73346C34685F64616E5F6C7570617D",
+    "attachment": null,
+    "answer": "dummy_hash_crypto4_replace_with_actual"
+  },
+  {
+    "id": "forensic1",
+    "category": "Forensic",
+    "name": "Question 1: Lokasi Rahasia",
+    "points": 150,
+    "difficulty": "Medium",
+    "description": "Tau kan ini dimana?, hint nya adalah:\n- Format Flag: SIJA{PLUS CODES}\n- Maps",
+    "attachment": "foto/smktercinta.jpg",
+    "answer": "dummy_hash_forensic1_replace_with_actual"
+  },
+  {
+    "id": "forensic2",
+    "category": "Forensic",
+    "name": "Question 2: Explore Lagi",
+    "points": 200,
+    "difficulty": "Hard",
+    "description": "Hint nya ada di Whatsapp dan Jangan Lupa di Decode",
+    "attachment": null,
+    "answer": "dummy_hash_forensic2_replace_with_actual"
+  }
+]
